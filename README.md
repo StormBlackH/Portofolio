@@ -1,4 +1,4 @@
-# 🚀 [Nama Project]
+# 🚀 Portofolio
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/[username]/[repo]?style=social)](https://github.com/[username]/[repo]/stargazers)
